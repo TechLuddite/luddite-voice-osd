@@ -1,5 +1,10 @@
 # Luddite Voice OSD
 
+> **Retired.** This plugin is no longer maintained, and delisting from the Omarchy
+> Plugin Marketplace was requested on 2026-11-27 in
+> [omacom/omarchy-plugin-marketplace#16053](https://github.com/omacom/omarchy-plugin-marketplace/issues/16053).
+> For a theme-aware dictation OSD, use the Quickshell OSD that ships with Voxtype.
+
 Compact recording and processing windows for local [Voxtype](https://github.com/peteonrails/voxtype)
 dictation on Omarchy Quattro. The popup follows the active Omarchy theme using
 the shell's actual `Commons` and `Ui` components. Its surface follows the system
